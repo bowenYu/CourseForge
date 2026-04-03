@@ -18,7 +18,7 @@
 
 注意：下面内容是AI生成的，可能有误。我懒得改了。但SKILL基本能用。
 
-我用生成的内容，扔到openMAIC上生成了一个具体的课，内容是讲github的基本使用的。放到\skills\teaching-ppt-atms\output下了，可以参考。
+我用生成的内容，扔到openMAIC上生成了一个具体的课，内容是讲git和github的基本使用的。放到\skills\teaching-ppt-atms\output下了，可以参考。
 
 ## ✨ 特性
 
